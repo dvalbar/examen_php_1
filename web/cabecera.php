@@ -16,7 +16,7 @@ else
 spl_autoload_register(function ($clase) {
     $rutas = [
         RUTABASE . '/scripts/clases/',
-        RUTABASE . '/aplicacion/clases/'
+        RUTABASE . '/datos/' // Autocarga
     ];
 
     foreach ($rutas as $ruta) {
@@ -40,7 +40,5 @@ include_once(RUTABASE . "/scripts/librerias/validacion.php");
 // Abrir la sesión
 session_start();
 
-// Para implementarlo se aconseja crear en el fichero cabecera.php una instancia de ACLArray y
-// otra de Acceso
-$acl = new ACLArray();
+// Objeto acesso
 $acceso = new Acceso();

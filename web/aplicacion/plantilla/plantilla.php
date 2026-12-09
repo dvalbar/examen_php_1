@@ -65,14 +65,6 @@ function inicioCuerpo(string $cabecera, array $barraUbi = []) // $barraUbi es un
 
             <!-- Iniciar sesión -->
             <div id="barraLogin">
-                <!-- Si hemos iniciado sesión aparece el Usuario y un enlace para cerrar la sesión -->
-                <?php if ($acceso->hayUsuario()) { ?>
-                    Usuario: <?php echo htmlspecialchars($acceso->getNombre()); ?>
-                    | <a href="/aplicacion/acceso/loggout.php">Cerrar sesión</a>
-                <?php } else { ?>
-                    <!-- Si no hemos iniciado sesión aparece el enlace para iniciar sesión -->
-                    <a href="/aplicacion/acceso/login.php">Iniciar sesión</a>
-                <?php } ?>
             </div>
 
             <!-- Barra Menú -->
